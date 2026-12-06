@@ -1,0 +1,4 @@
+lugar,operacion,n_retirados,mediana_dias,p25_dias,p75_dias,pct_7d,pct_30d,pais,estudio_url,periodo
+Ecuador,arriendo,573,4,2,4,81.33,99.83,Ecuador,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,71,9,2,16,47.89,98.59,Ecuador,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-guayaquil-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,484,4,2,4,87.6,100.0,Ecuador,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-quito-ecuador,diciembre de 2026

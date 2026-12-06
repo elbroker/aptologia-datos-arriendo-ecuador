@@ -1,0 +1,27 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+Cuenca (Ecuador),arriendo,40-69,37,400,8,400,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),arriendo,70-99,63,490,6,490,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),arriendo,100-149,102,550,5,550,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),arriendo,150+,141,1000,4,1000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-cuenca-ecuador,diciembre de 2026
+Ecuador,arriendo,<40,122,250,10,250,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-ecuador,diciembre de 2026
+Ecuador,arriendo,40-69,604,500,9,500,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-ecuador,diciembre de 2026
+Ecuador,arriendo,70-99,1080,680,8,680,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-ecuador,diciembre de 2026
+Ecuador,arriendo,100-149,1252,800,7,800,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-ecuador,diciembre de 2026
+Ecuador,arriendo,150+,2064,1600,6,1600,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,<40,80,250,10,250,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,40-69,357,450,8,450,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,70-99,724,728,9,728,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,100-149,803,850,7,850,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,150+,1276,1700,6,1700,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-guayaquil-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,<40,30,415,17,415,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-quito-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,40-69,207,550,10,550,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-quito-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,70-99,292,650,8,650,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-quito-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,100-149,347,850,7,850,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-quito-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,150+,649,1600,5,1600,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-quito-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",arriendo,70-99,65,1100,12,1100,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-samborondon-guayaquil-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",arriendo,100-149,116,1300,10,1300,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-samborondon-guayaquil-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",arriendo,150+,350,2500,8,2500,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-samborondon-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",arriendo,40-69,60,543,12,543,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",arriendo,70-99,81,675,8,675,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",arriendo,100-149,66,750,7,750,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",arriendo,150+,43,1300,5,1300,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-arriendo-tarqui-guayaquil-ecuador,diciembre de 2026

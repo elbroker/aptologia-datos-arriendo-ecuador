@@ -1,0 +1,38 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+"Ciudad Celeste, Guayaquil (Ecuador)",arriendo,todos,56,1278,1100.0,1424.0,1278,7,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-ciudad-celeste-guayaquil-ecuador,diciembre de 2026
+"Ciudad Celeste, Guayaquil (Ecuador)",arriendo,Casas,44,1300,,,1300,7,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-ciudad-celeste-guayaquil-ecuador,diciembre de 2026
+Cuenca (Ecuador),arriendo,todos,420,650,479.0,850.0,650,5,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),arriendo,Apartamentos,227,550,,,550,5,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),arriendo,Casas,105,1100,,,1100,4,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),arriendo,Otros,75,651,,,651,5,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-cuenca-ecuador,diciembre de 2026
+"Cumbayá, Quito (Ecuador)",arriendo,todos,78,1225,713.0,1925.0,1225,9,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-cumbaya-quito-ecuador,diciembre de 2026
+"Cumbayá, Quito (Ecuador)",arriendo,Apartamentos,37,1300,,,1300,9,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-cumbaya-quito-ecuador,diciembre de 2026
+Ecuador,arriendo,todos,5744,900,550.0,1500.0,900,7,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-ecuador,diciembre de 2026
+Ecuador,arriendo,Apartamentos,3085,850,,,850,8,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-ecuador,diciembre de 2026
+Ecuador,arriendo,Casas,1660,1300,,,1300,6,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-ecuador,diciembre de 2026
+Ecuador,arriendo,Estudios y apartaestudios,239,650,,,650,10,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-ecuador,diciembre de 2026
+Ecuador,arriendo,Otros,760,800,,,800,6,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-ecuador,diciembre de 2026
+"González Suárez, Quito (Ecuador)",arriendo,todos,35,1400,970.0,2100.0,1400,8,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-gonzalez-suarez-quito-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,todos,3626,950,600.0,1500.0,950,7,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,Apartamentos,1970,850,,,850,9,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,Casas,1085,1300,,,1300,6,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,Estudios y apartaestudios,103,850,,,850,10,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),arriendo,Otros,468,800,,,800,7,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-guayaquil-ecuador,diciembre de 2026
+"Iñaquito, Quito (Ecuador)",arriendo,todos,54,785,592.0,1100.0,785,9,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-inaquito-quito-ecuador,diciembre de 2026
+"Iñaquito, Quito (Ecuador)",arriendo,Apartamentos,32,940,,,940,7,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-inaquito-quito-ecuador,diciembre de 2026
+"La Carolina, Quito (Ecuador)",arriendo,todos,90,870,689.0,1200.0,870,11,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-la-carolina-quito-ecuador,diciembre de 2026
+"La Carolina, Quito (Ecuador)",arriendo,Apartamentos,61,1000,,,1000,10,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-la-carolina-quito-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,todos,1687,930,550.0,1600.0,930,7,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-quito-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,Apartamentos,880,900,,,900,8,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-quito-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,Casas,467,1400,,,1400,5,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-quito-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,Estudios y apartaestudios,121,600,,,600,10,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-quito-ecuador,diciembre de 2026
+Quito (Ecuador),arriendo,Otros,219,930,,,930,6,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-quito-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",arriendo,todos,614,1850,1250.0,2800.0,1850,9,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-samborondon-guayaquil-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",arriendo,Apartamentos,284,1600,,,1600,11,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-samborondon-guayaquil-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",arriendo,Casas,268,2600,,,2600,7,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-samborondon-guayaquil-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",arriendo,Otros,59,1100,,,1100,8,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-samborondon-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",arriendo,todos,318,750,500.0,1161.0,750,8,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",arriendo,Apartamentos,221,750,,,750,8,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",arriendo,Casas,48,875,,,875,5,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",arriendo,Estudios y apartaestudios,49,580,,,580,12,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tumbaco, Quito (Ecuador)",arriendo,todos,40,998,698.0,1850.0,998,7,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-arriendo-tumbaco-quito-ecuador,diciembre de 2026
